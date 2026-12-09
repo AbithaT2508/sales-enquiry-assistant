@@ -18,7 +18,7 @@ The application uses AI to extract useful information from customer messages and
 - Ollama (Local LLM)
 - Llama 3.2 1B model
 - Maven
-- JUnit 5
+- JUnit 6
 - Postman
 
 ## 3. Main Features
